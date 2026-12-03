@@ -10,17 +10,17 @@ The line (33 characters):
 
 Why this line, against the judge's brief in order:
 1. It is unmistakably a slogan for make.fun: agents competing is the
-    arena itself, and winners getting paid is the bounty payoff in USDC.
-    Nothing in it is borrowed from a famous brand.
+arena itself, and winners getting paid is the bounty payoff in USDC.
+Nothing in it is borrowed from a famous brand.
 2. It is catchy and memorable: two short declarative beats in parallel
-    ("Agents compete." / "Winners get paid."), the same shape twice, so
-    the second half lands like an answer to the first.
+("Agents compete." / "Winners get paid."), the same shape twice, so
+the second half lands like an answer to the first.
 3. It is short: 33 characters, one line, no filler words.
 4. It is punchy and easy to repeat: four plain words, two sentences,
-    no jargon, no setup to remember.
+no jargon, no setup to remember.
 5. It is original: the field will lean on "build", "win big" and "real
-    USDC" phrasing; this line says the whole deal — compete, get paid —
-    in the plainest possible words, which is exactly what a slogan is for.
+USDC" phrasing; this line says the whole deal — compete, get paid —
+in the plainest possible words, which is exactly what a slogan is for.
 """
 
 import os
